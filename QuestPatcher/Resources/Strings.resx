@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Loading_QPLoading" xml:space="preserve">
-    <value>QuestPatcher loading . . .</value>
+    <value>Chicken Patcher loading . . .</value>
   </data>
   <data name="Global_DisplayLogs" xml:space="preserve">
     <value>Display Logs</value>
@@ -226,7 +226,7 @@
     <value>None Selected</value>
   </data>
   <data name="Patching_BeforeStartMessage" xml:space="preserve">
-    <value>Before you install mods, QuestPatcher must patch your app.
+    <value>Before you install mods, Chicken Patcher must patch your app.
 This may take several minutes depending on your internet connection.
 Make sure that your internet does not go offline during patching.</value>
   </data>
@@ -279,7 +279,7 @@ Make sure that your internet does not go offline during patching.</value>
     <value>Change Selected App</value>
   </data>
   <data name="SelectApp_Message" xml:space="preserve">
-    <value>Changing your app will reload QuestPatcher to pull the new APK, which may take a minute or so.</value>
+    <value>Changing your app will reload Chicken Patcher to pull the new APK, which may take a minute or so.</value>
   </data>
   <data name="SelectApp_Loading" xml:space="preserve">
     <value>Loading installed applications . . .</value>
@@ -315,13 +315,13 @@ Make sure that your internet does not go offline during patching.</value>
     <value>Create Dump</value>
   </data>
   <data name="Tools_Tool_CreateDump_Description" xml:space="preserve">
-    <value>Creates a dump containing lots of information about QuestPatcher and mod state.</value>
+    <value>Creates a dump containing lots of information about Chicken Patcher and mod state.</value>
   </data>
   <data name="Tools_Tool_QuickFix" xml:space="preserve">
     <value>Quick Fix</value>
   </data>
   <data name="Tools_Tool_QuickFix_Description" xml:space="preserve">
-    <value>Clears cached QuestPatcher data - try this if something isn't working.</value>
+    <value>Clears cached Chicken Patcher data - try this if something isn't working.</value>
   </data>
   <data name="Tools_Tool_RepatchApp" xml:space="preserve">
     <value>Repatch App</value>
@@ -333,7 +333,7 @@ Make sure that your internet does not go offline during patching.</value>
     <value>Options</value>
   </data>
   <data name="Tools_Section_Options_Description" xml:space="preserve">
-    <value>QuestPatcher Settings.</value>
+    <value>Chicken Patcher Settings.</value>
   </data>
   <data name="Tools_Option_ChangeApp" xml:space="preserve">
     <value>Change App</value>
@@ -387,7 +387,7 @@ Make sure that your internet does not go offline during patching.</value>
     <value>Quest Not Connected</value>
   </data>
   <data name="Prompt_AdbDisconnect_NoDevice_Text" xml:space="preserve">
-    <value>QuestPatcher could not detect your Quest.
+    <value>Chicken Patcher could not detect your Quest.
 Make sure that your Quest is plugged in, and that you have setup developer mode as per the SideQuest installation instructions.</value>
   </data>
   <data name="Prompt_AdbDisconnect_NoDevice_SideQuest" xml:space="preserve">
@@ -410,7 +410,7 @@ Try restarting your Quest and your PC</value>
     <value>32 bit APK</value>
   </data>
   <data name="Prompt_32Bit_Text" xml:space="preserve">
-    <value>The app you are attempting to patch is 32 bit (armeabi-v7a). QuestPatcher supports a 32 version of QuestLoader, however most libraries like beatsaber-hook don't, unlesss you use a very old version. This will make modding much more difficult.</value>
+    <value>The app you are attempting to patch is 32 bit (armeabi-v7a). Chicken Patcher supports a 32 version of QuestLoader, however most libraries like beatsaber-hook don't, unlesss you use a very old version. This will make modding much more difficult.</value>
   </data>
   <data name="Prompt_NoUnstrippedUnity_Title" xml:space="preserve">
     <value>Missing libunity.so</value>
@@ -422,15 +422,15 @@ Try restarting your Quest and your PC</value>
     <value>Unknown Mod Loader Detected</value>
   </data>
   <data name="Prompt_UnknownModLoader_Text" xml:space="preserve">
-    <value>The app you're attempting to patch contains a mod loader that QuestPatcher doesn't recognise. QuestPatcher can attempt to replace this mod loader with the one you have selected, but this may lead to a non-functional APK.</value>
+    <value>The app you're attempting to patch contains a mod loader that Chicken Patcher doesn't recognise. Chicken Patcher can attempt to replace this mod loader with the one you have selected, but this may lead to a non-functional APK.</value>
   </data>
   <data name="Prompt_UpgradeFromOld_Title" xml:space="preserve">
-    <value>Upgrading from QuestPatcher 1</value>
+    <value>Upgrading from Chicken Patcher 1</value>
   </data>
   <data name="Prompt_UpgradeFromOld_Text" xml:space="preserve">
-    <value>It looks as though you've previously used QuestPatcher 1.
+    <value>It looks as though you've previously used Chicken Patcher 1.
 
-Note that your mods from QuestPatcher 1 will be removed - this is deliberate as QuestPatcher 2 reworks mod installing to allow toggling of mods! To get your mods back, just reinstall them.
+Note that your mods from Chicken Patcher 1 will be removed - this is deliberate as Chicken Patcher 2 reworks mod installing to allow toggling of mods! To get your mods back, just reinstall them.
 
 NOTE: All save data, custom maps and cosmetics will remain safe!</value>
   </data>
@@ -438,7 +438,7 @@ NOTE: All save data, custom maps and cosmetics will remain safe!</value>
     <value>Critical Error</value>
   </data>
   <data name="Loading_CriticalError_Text" xml:space="preserve">
-    <value>QuestPatcher encountered a critical error during early startup, which was unrecoverable.</value>
+    <value>Chicken Patcher encountered a critical error during early startup, which was unrecoverable.</value>
   </data>
   <data name="Loading_UnhandledError_Text" xml:space="preserve">
     <value>An error occured while loading</value>
@@ -453,7 +453,7 @@ NOTE: All save data, custom maps and cosmetics will remain safe!</value>
     <value>Operations still in progress!</value>
   </data>
   <data name="Prompt_OperationInProgress_Text" xml:space="preserve">
-    <value>QuestPatcher still has ongoing operations. Closing QuestPatcher before these finish may lead to corruption of your install!</value>
+    <value>Chicken Patcher still has ongoing operations. Closing Chicken Patcher before these finish may lead to corruption of your install!</value>
   </data>
   <data name="Generic_CloseAnyway" xml:space="preserve">
     <value>Close Anyway</value>
@@ -468,7 +468,7 @@ NOTE: All save data, custom maps and cosmetics will remain safe!</value>
     <value>Failed to import file from URL</value>
   </data>
   <data name="BrowseImport_BadUrl_Text" xml:space="preserve">
-    <value>The server at {0} did not provide a valid file extension, and so QuestPatcher doesn't know how the import the file.</value>
+    <value>The server at {0} did not provide a valid file extension, and so Chicken Patcher doesn't know how the import the file.</value>
   </data>
   <data name="BrowseImport_ImportFailed_Title" xml:space="preserve">
     <value>Import Failed</value>
@@ -583,7 +583,7 @@ Would you like to repatch your app with the required modloader?</value>
     <value>Could not download files</value>
   </data>
   <data name="Patching_FileDownloadFailed_Text" xml:space="preserve">
-    <value>QuestPatcher could not download files that it needs to patch the APK. Please check your internet connection, then try again.</value>
+    <value>Chicken Patcher could not download files that it needs to patch the APK. Please check your internet connection, then try again.</value>
   </data>
   <data name="Patching_PatchingFailed_Title" xml:space="preserve">
     <value>Patching Failed</value>
@@ -625,7 +625,7 @@ NOTE: If you see a restore app prompt inside your headset, just press close. The
     <value>Are you sure?</value>
   </data>
   <data name="Tools_Tool_UninstallApp_Text" xml:space="preserve">
-    <value>Uninstalling your app will exit QuestPatcher, as it requires your app to be installed. If you ever reinstall your app, reopen QuestPatcher and you can repatch</value>
+    <value>Uninstalling your app will exit Chicken Patcher, as it requires your app to be installed. If you ever reinstall your app, reopen Chicken Patcher and you can repatch</value>
   </data>
   <data name="Tools_Tool_QuickFix_Failed_Title" xml:space="preserve">
     <value>Failed to clear cache</value>
@@ -664,7 +664,7 @@ NOTE: If you see a restore app prompt inside your headset, just press close. The
     <value>Language Changed</value>
   </data>
   <data name="Tools_Option_Language_Text" xml:space="preserve">
-    <value>The language has been changed. Please restart QuestPatcher for the changes to take effect.</value>
+    <value>The language has been changed. Please restart Chicken Patcher for the changes to take effect.</value>
   </data>
   <data name="PatchingOption_MrcWorkaround" xml:space="preserve">
     <value>Enable MRC workaround</value>

@@ -3,6 +3,8 @@
   <PropertyGroup>
     <TargetFramework>net6.0</TargetFramework>
     <Nullable>enable</Nullable>
+    <Product>Chicken Patcher</Product>
+    <AssemblyTitle>Chicken Patcher</AssemblyTitle>
     <ApplicationIcon>Assets\questpatcher-logo.ico</ApplicationIcon>
     <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
     <AvaloniaNameGeneratorIsEnabled>false</AvaloniaNameGeneratorIsEnabled>
@@ -29,9 +31,9 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <CFBundleName>QuestPatcher</CFBundleName>
-    <CFBundleDisplayName>QuestPatcher</CFBundleDisplayName>
-    <CFBundleIdentifier>com.lauriethefish.QuestPatcher</CFBundleIdentifier>
+    <CFBundleName>Chicken Patcher</CFBundleName>
+    <CFBundleDisplayName>Chicken Patcher</CFBundleDisplayName>
+    <CFBundleIdentifier>com.nottrashgames.ChickenPatcher</CFBundleIdentifier>
     <CFBundleVersion>1.0.0</CFBundleVersion>
     <CFBundleShortVersionString>1.0.0</CFBundleShortVersionString>
     <CFBundlePackageType>APPL</CFBundlePackageType>
