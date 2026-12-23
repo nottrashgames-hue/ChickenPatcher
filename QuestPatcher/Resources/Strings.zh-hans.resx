@@ -12,7 +12,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
     <data name="Loading_QPLoading" xml:space="preserve">
-        <value>QuestPatcher 正在加载 . . .</value>
+        <value>Chicken Patcher 正在加载 . . .</value>
     </data>
     <data name="Global_DisplayLogs" xml:space="preserve">
         <value>显示日志</value>
@@ -108,7 +108,7 @@
         <value>未选择</value>
     </data>
     <data name="Patching_BeforeStartMessage" xml:space="preserve">
-        <value>在你安装mod之前，QuestPatcher必须给你的应用打上补丁
+        <value>在你安装mod之前，Chicken Patcher必须给你的应用打上补丁
 这可能会花一些时间（具体取决于你的网络连接）
 在打补丁期间，请保证网络连接</value>
     </data>
@@ -158,7 +158,7 @@
         <value>正在加载已安装的应用 . . .</value>
     </data>
     <data name="SelectApp_Message" xml:space="preserve">
-        <value>更改应用将重启载 QuestPatcher 以提取新的 APK，这可能需要一分钟左右的时间。</value>
+        <value>更改应用将重启载 Chicken Patcher 以提取新的 APK，这可能需要一分钟左右的时间。</value>
     </data>
     <data name="SelectApp_Title" xml:space="preserve">
         <value>更改应用</value>
@@ -212,7 +212,7 @@
         <value>设置</value>
     </data>
     <data name="Tools_Section_Options_Description" xml:space="preserve">
-        <value>QuestPatcher设置</value>
+        <value>Chicken Patcher设置</value>
     </data>
     <data name="Tools_Option_ChangeApp" xml:space="preserve">
         <value>更换应用</value>
@@ -263,7 +263,7 @@
         <value>Quest没有连接</value>
     </data>
     <data name="Prompt_AdbDisconnect_NoDevice_Text" xml:space="preserve">
-        <value>QuestPatcher 无法检测到你的 Quest.
+        <value>Chicken Patcher 无法检测到你的 Quest.
 请检查你的 Quest 是否插入了电脑, 并且是否已按照 SideQuest 安装说明设置开发人员模式。</value>
     </data>
     <data name="Prompt_AdbDisconnect_NoDevice_SideQuest" xml:space="preserve">
@@ -292,21 +292,21 @@
         <value>32 位 APK</value>
     </data>
     <data name="Prompt_32Bit_Text" xml:space="preserve">
-        <value>您尝试打补丁的应用程序是 32 位 (armeabi-v7a)。 QuestPatcher 支持 32 版本的 QuestLoader，但大多数库（如 beatsaber-hook）不支持，除非您使用非常旧的版本。这将使打Mod变得更加困难。</value>
+        <value>您尝试打补丁的应用程序是 32 位 (armeabi-v7a)。 Chicken Patcher 支持 32 版本的 QuestLoader，但大多数库（如 beatsaber-hook）不支持，除非您使用非常旧的版本。这将使打Mod变得更加困难。</value>
     </data>
     <data name="Prompt_UnknownModLoader_Title" xml:space="preserve">
         <value>检测到了未知的Mod注入器</value>
     </data>
     <data name="Prompt_UnknownModLoader_Text" xml:space="preserve">
-        <value>您尝试打补丁的应用包含了一个 QuestPatcher 无法识别的Mod注入器。QuestPatcher 会尝试将已有的注入器替换为你选择的，但是这可能会导致最终的文件无法正常运行。</value>
+        <value>您尝试打补丁的应用包含了一个 Chicken Patcher 无法识别的Mod注入器。Chicken Patcher 会尝试将已有的注入器替换为你选择的，但是这可能会导致最终的文件无法正常运行。</value>
     </data>
     <data name="Prompt_UpgradeFromOld_Title" xml:space="preserve">
-        <value>从QuestPatcher 1升级</value>
+        <value>从Chicken Patcher 1升级</value>
     </data>
     <data name="Prompt_UpgradeFromOld_Text" xml:space="preserve">
-        <value>看来您以前使用过 QuestPatcher 1。
+        <value>看来您以前使用过 Chicken Patcher 1。
 
-请注意，您的 QuestPatcher 1 中的模组将被删除 - 这是故意的，因为 QuestPatcher 2 重新设计了模组安装以允许开关模组！ 要恢复您的模组，只需重新安装它们即可。
+请注意，您的 Chicken Patcher 1 中的模组将被删除 - 这是故意的，因为 Chicken Patcher 2 重新设计了模组安装以允许开关模组！ 要恢复您的模组，只需重新安装它们即可。
 
 注意：保存数据、自定义地图和装饰品不会受到影响！</value>
     </data>
@@ -314,7 +314,7 @@
         <value>严重错误</value>
     </data>
     <data name="Loading_CriticalError_Text" xml:space="preserve">
-        <value>QuestPatcher 在启动过程中遇到了无法恢复的严重错误。</value>
+        <value>Chicken Patcher 在启动过程中遇到了无法恢复的严重错误。</value>
     </data>
     <data name="Loading_UnhandledError_Title" xml:space="preserve">
         <value>出错了！</value>
@@ -329,7 +329,7 @@
         <value>操作仍在处理中！</value>
     </data>
     <data name="Prompt_OperationInProgress_Text" xml:space="preserve">
-        <value>QuestPatcher正在处理中。在处理完成前强行关闭可能会损坏你的游戏！</value>
+        <value>Chicken Patcher正在处理中。在处理完成前强行关闭可能会损坏你的游戏！</value>
     </data>
     <data name="Generic_CloseAnyway" xml:space="preserve">
         <value>仍然关闭</value>
@@ -372,7 +372,7 @@
         <value>立即启用</value>
     </data>
     <data name="BrowseImport_BadUrl_Text" xml:space="preserve">
-        <value>{0} 的服务器未提供有效的文件后缀名，因此 QuestPatcher 不知道如何导入这个文件。</value>
+        <value>{0} 的服务器未提供有效的文件后缀名，因此 Chicken Patcher 不知道如何导入这个文件。</value>
     </data>
     <data name="BrowseImport_BadUrl_Title" xml:space="preserve">
         <value>无法从 URL 导入文件</value>
@@ -492,7 +492,7 @@
         <value>(6/6) 安装改过的APK</value>
     </data>
     <data name="Patching_FileDownloadFailed_Text" xml:space="preserve">
-        <value>QuestPatcher 无法下载打补丁所需的文件。 请检查您的互联网连接，然后重试。</value>
+        <value>Chicken Patcher 无法下载打补丁所需的文件。 请检查您的互联网连接，然后重试。</value>
     </data>
     <data name="Patching_FileDownloadFailed_Title" xml:space="preserve">
         <value>无法下载文件</value>
@@ -540,7 +540,7 @@
         <value>语言已更改</value>
     </data>
     <data name="Tools_Option_Language_Text" xml:space="preserve">
-        <value>语言已更改。 请重新启动 QuestPatcher 以使更改生效。</value>
+        <value>语言已更改。 请重新启动 Chicken Patcher 以使更改生效。</value>
     </data>
     <data name="PatchingOption_BodyTracking" xml:space="preserve">
         <value>启用身体追踪</value>

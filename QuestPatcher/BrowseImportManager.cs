@@ -33,7 +33,7 @@ namespace QuestPatcher
 
         private readonly FilePickerFileType _modsFilter = new("Quest Mods")
         {
-            Patterns = new List<string>() { "*.qmod" }
+            Patterns = new List<string>() { "*.qmod", "*.so" }
         };
 
         private Queue<FileImportInfo>? _currentImportQueue;
